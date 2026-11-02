@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/Program_1_OOP/starter/build/cmake_install.cmake",
+		"/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/Program_1_OOP/starter/build/_deps/ftxui-build/cmake_install.cmake",
+		"/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/Program_1_OOP/starter/build/_deps/ftxui-build/examples/cmake_install.cmake",
+		"/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/Program_1_OOP/starter/build/_deps/ftxui-build/doc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
