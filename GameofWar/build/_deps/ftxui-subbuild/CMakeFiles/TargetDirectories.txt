@@ -1,0 +1,3 @@
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/edit_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/rebuild_cache.dir

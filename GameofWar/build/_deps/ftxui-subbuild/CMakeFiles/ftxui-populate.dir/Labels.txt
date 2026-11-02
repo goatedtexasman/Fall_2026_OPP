@@ -1,0 +1,14 @@
+# Target labels
+ ftxui-populate
+# Source files and their labels
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate-complete.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-build.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-configure.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-download.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-install.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-mkdir.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-patch.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-test.rule
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-subbuild/ftxui-populate-prefix/src/ftxui-populate-stamp/ftxui-populate-update.rule

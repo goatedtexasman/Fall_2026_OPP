@@ -1,0 +1,12 @@
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/CMakeFiles/war.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/CMakeFiles/edit_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/CMakeFiles/rebuild_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/CMakeFiles/screen.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/CMakeFiles/dom.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/CMakeFiles/component.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/CMakeFiles/edit_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/CMakeFiles/rebuild_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/examples/CMakeFiles/edit_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/examples/CMakeFiles/rebuild_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/doc/CMakeFiles/edit_cache.dir
+/Users/goatedtexasman/Desktop/github fall 2026/Fall_2026_OPP/GameofWar/build/_deps/ftxui-build/doc/CMakeFiles/rebuild_cache.dir
